@@ -4055,22 +4055,21 @@
             "note_used": true,
             "generated_at": "20261128_103452",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261128_103452.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "日本語誤字：「必要る」は存在しない活用形。正しくは「必要になる」「必要とされる」等"
-            ],
-            "audit_at": "2026-11-28 10:50:02"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-28T12:48:40.866925",
+            "published_to_note": true,
+            "published_at": "2026-11-28 12:49:16"
         },
         "1": {
             "note_used": true,
             "generated_at": "20261128_103744",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261128_103744.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "ヘッジ剥がれ：「potentially」でヘッジされた情報が断定形に変換",
-                "固有名詞表記ゆれ：「VIctory-NVIDIA」vs「Victory-NVIDIA」"
-            ],
-            "audit_at": "2026-11-28 10:50:02"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-28T12:48:40.866925",
+            "published_to_note": true,
+            "published_at": "2026-11-28 12:49:49"
         },
         "2": {
             "note_used": true,
@@ -4086,12 +4085,11 @@
             "note_used": true,
             "generated_at": "20261128_104226",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261128_104226.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "表記ゆれ：「ベアメタル」が見出しで「バレーメタル」に誤変換",
-                "表記ゆれ：「ブロート」と「ブローツ」の混在"
-            ],
-            "audit_at": "2026-11-28 10:50:02"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-28T12:48:40.866925",
+            "published_to_note": true,
+            "published_at": "2026-11-28 12:50:22"
         },
         "4": {
             "note_used": true,
@@ -4107,12 +4105,69 @@
             "note_used": true,
             "generated_at": "20261128_104736",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261128_104736.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-28T12:48:40.866925",
+            "published_to_note": true,
+            "published_at": "2026-11-28 12:50:55"
+        }
+    },
+    "output_prex_posts_20261129_101550.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261129_103521",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_103521.md",
             "audit_passed": false,
             "audit_reasons": [
-                "日本語誤字：「エージェ語」は「エージェント」の誤変換",
-                "表記誤字：「インパリケーション」は「インプリケーション」の誤変換"
+                "LLMsが優れた数学家に与える生産性の倍増は元データに無い具体的数値のハルシネーション; 「浮角」は日本語として存在しない誤変換語; 「基理」も標準的な日本語表現として不自然"
             ],
-            "audit_at": "2026-11-28 10:50:02"
+            "audit_at": "2026-11-29 10:56:10"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261129_103749",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_103749.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「16種類以上の深層研究エージェント」は元データの「16種類」を誤った数値表現に改変したハルシネーション"
+            ],
+            "audit_at": "2026-11-29 10:56:10"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261129_104021",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_104021.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-29 10:56:10"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261129_104222",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_104222.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-29 10:56:10"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261129_104527",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_104527.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「となるです」は日本語として文法的に破綻した誤表現(「となります」または「となるのです」が正)"
+            ],
+            "audit_at": "2026-11-29 10:56:10"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261129_104819",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261129_104819.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「インパリケーション」は正しい日本語「インプリケーション」が誤変換された意味不明な語"
+            ],
+            "audit_at": "2026-11-29 10:56:10"
         }
     }
 }

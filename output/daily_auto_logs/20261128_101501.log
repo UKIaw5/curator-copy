@@ -231,3 +231,82 @@ Update available: cloakbrowser 0.5.8 → 0.7.3. Run: pip install --upgrade cloak
 ✅ Scheduled for 2026-11-29 09:41!
 
 🎉 All posts scheduled! Archived file to `output/archive/output_x_posts_20261128_101539.md`!
+To github.com:UKIaw5/curator-copy.git
+   4a3a197..9497938  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が4件あります:
+
+- note_article_20261128_103452.md (raw: output_prex_posts_20261128_101539.md, idx: 0)
+    理由: 日本語誤字：「必要る」は存在しない活用形。正しくは「必要になる」「必要とされる」等
+
+- note_article_20261128_103744.md (raw: output_prex_posts_20261128_101539.md, idx: 1)
+    理由: ヘッジ剥がれ：「potentially」でヘッジされた情報が断定形に変換
+    理由: 固有名詞表記ゆれ：「VIctory-NVIDIA」vs「Victory-NVIDIA」
+
+- note_article_20261128_104226.md (raw: output_prex_posts_20261128_101539.md, idx: 3)
+    理由: 表記ゆれ：「ベアメタル」が見出しで「バレーメタル」に誤変換
+    理由: 表記ゆれ：「ブロート」と「ブローツ」の混在
+
+- note_article_20261128_104736.md (raw: output_prex_posts_20261128_101539.md, idx: 5)
+    理由: 日本語誤字：「エージェ語」は「エージェント」の誤変換
+    理由: 表記誤字：「インパリケーション」は「インプリケーション」の誤変換
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261128_101501.log
+
+🐦 X投稿: 6件 予約
+   - 2026-11-28 12:27
+   - 2026-11-28 15:21
+   - 2026-11-28 18:50
+   - 2026-11-28 21:56
+   - 2026-11-29 07:43
+   - 2026-11-29 09:41
+
+📝 note.com: 2件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が4件あります:
+
+- note_article_20261128_103452.md (raw: output_prex_posts_20261128_101539.md, idx: 0)
+    理由: 日本語誤字：「必要る」は存在しない活用形。正しくは「必要になる」「必要とされる」等
+
+- note_article_20261128_103744.md (raw: output_prex_posts_20261128_101539.md, idx: 1)
+    理由: ヘッジ剥がれ：「potentially」でヘッジされた情報が断定形に変換
+    理由: 固有名詞表記ゆれ：「VIctory-NVIDIA」vs「Victory-NVIDIA」
+
+- note_article_20261128_104226.md (raw: output_prex_posts_20261128_101539.md, idx: 3)
+    理由: 表記ゆれ：「ベアメタル」が見出しで「バレーメタル」に誤変換
+    理由: 表記ゆれ：「ブロート」と「ブローツ」の混在
+
+- note_article_20261128_104736.md (raw: output_prex_posts_20261128_101539.md, idx: 5)
+    理由: 日本語誤字：「エージェ語」は「エージェント」の誤変換
+    理由: 表記誤字：「インパリケーション」は「インプリケーション」の誤変換
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Sat Nov 28 10:57:46 JST 2026 ===
