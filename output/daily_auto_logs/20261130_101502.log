@@ -198,3 +198,97 @@ Update available: cloakbrowser 0.5.8 → 0.7.3. Run: pip install --upgrade cloak
 ✅ Scheduled for 2026-12-01 09:20!
 
 🎉 All posts scheduled! Archived file to `output/archive/output_x_posts_20261130_101541.md`!
+To github.com:UKIaw5/curator-copy.git
+   efa0d19..c8937b3  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が7件あります:
+
+- note_article_20261129_103521.md (raw: output_prex_posts_20261129_101550.md, idx: 0)
+    理由: LLMsが優れた数学家に与える生産性の倍増は元データに無い具体的数値のハルシネーション; 「浮角」は日本語として存在しない誤変換語; 「基理」も標準的な日本語表現として不自然
+
+- note_article_20261129_103749.md (raw: output_prex_posts_20261129_101550.md, idx: 1)
+    理由: 「16種類以上の深層研究エージェント」は元データの「16種類」を誤った数値表現に改変したハルシネーション
+
+- note_article_20261129_104527.md (raw: output_prex_posts_20261129_101550.md, idx: 4)
+    理由: 「となるです」は日本語として文法的に破綻した誤表現(「となります」または「となるのです」が正)
+
+- note_article_20261129_104819.md (raw: output_prex_posts_20261129_101550.md, idx: 5)
+    理由: 「インパリケーション」は正しい日本語「インプリケーション」が誤変換された意味不明な語
+
+- note_article_20261130_103522.md (raw: output_prex_posts_20261130_101541.md, idx: 0)
+    理由: 見出し「■ 4. 開発者とAI安全研究者へのインパリケーション」の「インパリケーション」は日本語として意味不明な誤変換（正しくは「インプリケーション」）; セクション3見出しで「アーティファクト」→「アーティファクツ」の表記ゆれがある
+
+- note_article_20261130_103733.md (raw: output_prex_posts_20261130_101541.md, idx: 1)
+    理由: 「■ この記事で得られること」内のランダム・アクセス・メモリの記述は元データに存在しないハルシネーション; 「■ 筆者の視点」セクションで英単語「Assembly」が未翻訳のまま日本語本文に混入
+
+- note_article_20261130_104148.md (raw: output_prex_posts_20261130_101541.md, idx: 3)
+    理由: 「■ この記事で得られること」で英単語「Reverse Engineering」が片仮名訳に変換されずそのまま混入（日本語品質の問題）
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261130_101502.log
+
+🐦 X投稿: 6件 予約
+   - 2026-11-30 12:12
+   - 2026-11-30 15:41
+   - 2026-11-30 19:15
+   - 2026-11-30 22:11
+   - 2026-12-01 07:40
+   - 2026-12-01 09:20
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が7件あります:
+
+- note_article_20261129_103521.md (raw: output_prex_posts_20261129_101550.md, idx: 0)
+    理由: LLMsが優れた数学家に与える生産性の倍増は元データに無い具体的数値のハルシネーション; 「浮角」は日本語として存在しない誤変換語; 「基理」も標準的な日本語表現として不自然
+
+- note_article_20261129_103749.md (raw: output_prex_posts_20261129_101550.md, idx: 1)
+    理由: 「16種類以上の深層研究エージェント」は元データの「16種類」を誤った数値表現に改変したハルシネーション
+
+- note_article_20261129_104527.md (raw: output_prex_posts_20261129_101550.md, idx: 4)
+    理由: 「となるです」は日本語として文法的に破綻した誤表現(「となります」または「となるのです」が正)
+
+- note_article_20261129_104819.md (raw: output_prex_posts_20261129_101550.md, idx: 5)
+    理由: 「インパリケーション」は正しい日本語「インプリケーション」が誤変換された意味不明な語
+
+- note_article_20261130_103522.md (raw: output_prex_posts_20261130_101541.md, idx: 0)
+    理由: 見出し「■ 4. 開発者とAI安全研究者へのインパリケーション」の「インパリケーション」は日本語として意味不明な誤変換（正しくは「インプリケーション」）; セクション3見出しで「アーティファクト」→「アーティファクツ」の表記ゆれがある
+
+- note_article_20261130_103733.md (raw: output_prex_posts_20261130_101541.md, idx: 1)
+    理由: 「■ この記事で得られること」内のランダム・アクセス・メモリの記述は元データに存在しないハルシネーション; 「■ 筆者の視点」セクションで英単語「Assembly」が未翻訳のまま日本語本文に混入
+
+- note_article_20261130_104148.md (raw: output_prex_posts_20261130_101541.md, idx: 3)
+    理由: 「■ この記事で得られること」で英単語「Reverse Engineering」が片仮名訳に変換されずそのまま混入（日本語品質の問題）
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + N
+
+⚠️ エラー/❌行が1件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Mon Nov 30 10:55:31 JST 2026 ===
