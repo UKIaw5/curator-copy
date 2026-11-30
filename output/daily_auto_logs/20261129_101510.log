@@ -201,3 +201,79 @@ Update available: cloakbrowser 0.5.8 → 0.7.3. Run: pip install --upgrade cloak
 ✅ Scheduled for 2026-11-30 09:29!
 
 🎉 All posts scheduled! Archived file to `output/archive/output_x_posts_20261129_101550.md`!
+To github.com:UKIaw5/curator-copy.git
+   9497938..efa0d19  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が4件あります:
+
+- note_article_20261129_103521.md (raw: output_prex_posts_20261129_101550.md, idx: 0)
+    理由: LLMsが優れた数学家に与える生産性の倍増は元データに無い具体的数値のハルシネーション; 「浮角」は日本語として存在しない誤変換語; 「基理」も標準的な日本語表現として不自然
+
+- note_article_20261129_103749.md (raw: output_prex_posts_20261129_101550.md, idx: 1)
+    理由: 「16種類以上の深層研究エージェント」は元データの「16種類」を誤った数値表現に改変したハルシネーション
+
+- note_article_20261129_104527.md (raw: output_prex_posts_20261129_101550.md, idx: 4)
+    理由: 「となるです」は日本語として文法的に破綻した誤表現(「となります」または「となるのです」が正)
+
+- note_article_20261129_104819.md (raw: output_prex_posts_20261129_101550.md, idx: 5)
+    理由: 「インパリケーション」は正しい日本語「インプリケーション」が誤変換された意味不明な語
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261129_101510.log
+
+🐦 X投稿: 6件 予約
+   - 2026-11-29 12:16
+   - 2026-11-29 15:18
+   - 2026-11-29 19:02
+   - 2026-11-29 22:05
+   - 2026-11-30 07:17
+   - 2026-11-30 09:29
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が4件あります:
+
+- note_article_20261129_103521.md (raw: output_prex_posts_20261129_101550.md, idx: 0)
+    理由: LLMsが優れた数学家に与える生産性の倍増は元データに無い具体的数値のハルシネーション; 「浮角」は日本語として存在しない誤変換語; 「基理」も標準的な日本語表現として不自然
+
+- note_article_20261129_103749.md (raw: output_prex_posts_20261129_101550.md, idx: 1)
+    理由: 「16種類以上の深層研究エージェント」は元データの「16種類」を誤った数値表現に改変したハルシネーション
+
+- note_article_20261129_104527.md (raw: output_prex_posts_20261129_101550.md, idx: 4)
+    理由: 「となるです」は日本語として文法的に破綻した誤表現(「となります」または「となるのです」が正)
+
+- note_article_20261129_104819.md (raw: output_prex_posts_20261129_101550.md, idx: 5)
+    理由: 「インパリケーション」は正しい日本語「インプリケーション」が誤変換された意味不明な語
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+⚠️ エラー/❌行が1件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Sun Nov 29 11:05:37 JST 2026 ===

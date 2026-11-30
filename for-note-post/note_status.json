@@ -4169,5 +4169,61 @@
             ],
             "audit_at": "2026-11-29 10:56:10"
         }
+    },
+    "output_prex_posts_20261130_101541.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261130_103522",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_103522.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "見出し「■ 4. 開発者とAI安全研究者へのインパリケーション」の「インパリケーション」は日本語として意味不明な誤変換（正しくは「インプリケーション」）; セクション3見出しで「アーティファクト」→「アーティファクツ」の表記ゆれがある"
+            ],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261130_103733",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_103733.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」内のランダム・アクセス・メモリの記述は元データに存在しないハルシネーション; 「■ 筆者の視点」セクションで英単語「Assembly」が未翻訳のまま日本語本文に混入"
+            ],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261130_103936",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_103936.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261130_104148",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_104148.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」で英単語「Reverse Engineering」が片仮名訳に変換されずそのまま混入（日本語品質の問題）"
+            ],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261130_104420",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_104420.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261130_104710",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261130_104710.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-11-30T10:49:40.631393"
+        }
     }
 }
