@@ -4299,5 +4299,70 @@
             ],
             "audit_at": "2026-12-01 10:49:51"
         }
+    },
+    "output_prex_posts_20261202_101543.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261202_103454",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_103454.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトルに簡体字中国語語彙混入（「在…上的…」「兼容性」）",
+                "本文に「オーディ」という脱字による意味不明な片仮名語"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261202_103734",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_103734.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "ハルシネーション：タイトルで「NVIDIA GPU加速」と特化表記だが、元データではNVIDIA/AMD/Intelが並列に挙げられているだけ"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261202_103956",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_103956.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "同じ記事内で「多モーダル」（タイトル）と「多モータル」（本文）の表記ゆれ",
+                "「アテンション重数」という誤変換（正しくは「アテンション重み」）"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261202_104211",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_104211.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "見出し構造が崩れている：目次で■3が予告されているが、本文では■2の後が■4に飛んでいる"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261202_104440",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_104440.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "簡体字中国語「启示」が混入（正しくは「啓示」）",
+                "「ドリブト」という誤変換（正しくは「ドリフト」）"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261202_104718",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261202_104718.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトルで「Reinforcement」が「リンforcement」という日本語と英語混在の破損状態で残っている"
+            ],
+            "audit_at": "2026-12-02 10:49:42"
+        }
     }
 }
