@@ -4364,5 +4364,65 @@
             ],
             "audit_at": "2026-12-02 10:49:42"
         }
+    },
+    "output_prex_posts_20261203_101538.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261203_103800",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_103800.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "記事全体で「アジェント設計」と「エージェント」の表記揺れ(他箇所はすべて「エージェント」)、見出し「■ 5. 主な得点」は「得点」が誤訳(本来は「要点」等)、「■ 2.」内でヘッジ剥がれによるハルシネーション"
+            ],
+            "audit_at": "2026-12-03 10:53:03"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261203_104009",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_104009.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル・目次・「得られること」が汎用的なプレースホルダー文言のままで、Step1(タイトル生成)が機能していない可能性"
+            ],
+            "audit_at": "2026-12-03 10:53:03"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261203_104229",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_104229.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「マチアベリアヌ」という片仮名語の繰り返し使用（正しくは「マキャベリアン」または「マキャベリズム的」）"
+            ],
+            "audit_at": "2026-12-03 10:53:03"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261203_104530",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_104530.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-03 10:53:03"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261203_104744",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_104744.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル「■ リンクされた表現強化拡散モデル」に元データにない「リンクされた」が誤って付加（固有名詞の断定的事実としての誤り）"
+            ],
+            "audit_at": "2026-12-03 10:53:03"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261203_105030",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261203_105030.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」に簡体字中国語「改进」の混入（正しくは「改善」）"
+            ],
+            "audit_at": "2026-12-03 10:53:03"
+        }
     }
 }
