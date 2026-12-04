@@ -185,3 +185,154 @@ Update available: cloakbrowser 0.5.8 → 0.7.4. Run: pip install --upgrade cloak
 ✅ Scheduled for 2026-12-05 09:23!
 
 🎉 All posts scheduled! Archived file to `output/archive/output_x_posts_20261204_101552.md`!
+To github.com:UKIaw5/curator-copy.git
+   3911512..be5eb6e  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が21件あります:
+
+- note_article_20261201_103649.md (raw: output_prex_posts_20261201_101545.md, idx: 1)
+    理由: 片仮名語の誤変換：「サプライズ拡張技術」と「監督モジュール」という同一概念の訳語が分裂
+
+- note_article_20261201_103917.md (raw: output_prex_posts_20261201_101545.md, idx: 2)
+    理由: 長音符脱落誤変換：「ハネス」は「ハーネス」の誤変換
+
+- note_article_20261201_104135.md (raw: output_prex_posts_20261201_101545.md, idx: 3)
+    理由: 目次と本文構成の不一致：「3. 実施結果と開発者への影響」の見出しが欠落
+
+- note_article_20261201_104425.md (raw: output_prex_posts_20261201_101545.md, idx: 4)
+    理由: 日本語誤変換：「栄養不足」は「ラベルの不足」の誤変換
+    理由: LaTeXコマンド残骸：\capが未除去
+
+- note_article_20261201_104713.md (raw: output_prex_posts_20261201_101545.md, idx: 5)
+    理由: DPO訳語誤り：「ダイレクトパリティ」は「ダイレクトプリファレンス」の誤訳
+    理由: ハルシネーション：「高度な推論を要するシナリオ」は元データにない表現
+
+- note_article_20261202_103454.md (raw: output_prex_posts_20261202_101543.md, idx: 0)
+    理由: タイトルに簡体字中国語語彙混入（「在…上的…」「兼容性」）
+    理由: 本文に「オーディ」という脱字による意味不明な片仮名語
+
+- note_article_20261202_103734.md (raw: output_prex_posts_20261202_101543.md, idx: 1)
+    理由: ハルシネーション：タイトルで「NVIDIA GPU加速」と特化表記だが、元データではNVIDIA/AMD/Intelが並列に挙げられているだけ
+
+- note_article_20261202_103956.md (raw: output_prex_posts_20261202_101543.md, idx: 2)
+    理由: 同じ記事内で「多モーダル」（タイトル）と「多モータル」（本文）の表記ゆれ
+    理由: 「アテンション重数」という誤変換（正しくは「アテンション重み」）
+
+- note_article_20261202_104211.md (raw: output_prex_posts_20261202_101543.md, idx: 3)
+    理由: 見出し構造が崩れている：目次で■3が予告されているが、本文では■2の後が■4に飛んでいる
+
+- note_article_20261202_104440.md (raw: output_prex_posts_20261202_101543.md, idx: 4)
+    理由: 簡体字中国語「启示」が混入（正しくは「啓示」）
+    理由: 「ドリブト」という誤変換（正しくは「ドリフト」）
+
+- note_article_20261202_104718.md (raw: output_prex_posts_20261202_101543.md, idx: 5)
+    理由: タイトルで「Reinforcement」が「リンforcement」という日本語と英語混在の破損状態で残っている
+
+- note_article_20261203_103800.md (raw: output_prex_posts_20261203_101538.md, idx: 0)
+    理由: 記事全体で「アジェント設計」と「エージェント」の表記揺れ(他箇所はすべて「エージェント」)、見出し「■ 5. 主な得点」は「得点」が誤訳(本来は「要点」等)、「■ 2.」内でヘッジ剥がれによるハルシネーション
+
+- note_article_20261203_104009.md (raw: output_prex_posts_20261203_101538.md, idx: 1)
+    理由: タイトル・目次・「得られること」が汎用的なプレースホルダー文言のままで、Step1(タイトル生成)が機能していない可能性
+
+- note_article_20261203_104229.md (raw: output_prex_posts_20261203_101538.md, idx: 2)
+    理由: 「マチアベリアヌ」という片仮名語の繰り返し使用（正しくは「マキャベリアン」または「マキャベリズム的」）
+
+- note_article_20261203_104744.md (raw: output_prex_posts_20261203_101538.md, idx: 4)
+    理由: タイトル「■ リンクされた表現強化拡散モデル」に元データにない「リンクされた」が誤って付加（固有名詞の断定的事実としての誤り）
+
+- note_article_20261203_105030.md (raw: output_prex_posts_20261203_101538.md, idx: 5)
+    理由: 「■ この記事で得られること」に簡体字中国語「改进」の混入（正しくは「改善」）
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_103820.md (raw: output_prex_posts_20261204_101552.md, idx: 1)
+    理由: タイトル行に「グrounded Policy Learning (GPL)」という破損したカタカナ変換が残っている(正しくは「Grounded」のまま使うか「グラウンデッド」等にすべき)
+    理由: 「メソッドology」という破損したカタカナ+ローマ字混成語が目次・本文見出しに2箇所残っている(正しくは「方法論」または「メソドロジー」)
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261204_104326.md (raw: output_prex_posts_20261204_101552.md, idx: 3)
+    理由: 「主要な発見とパフォーマンス分析」セクション内(43行目)にMarkdownの残骸であるアスタリスク「*」が本文中に取り残されており、note.com上では「*」がそのまま表示されてしまう
+
+- note_article_20261204_104557.md (raw: output_prex_posts_20261204_101552.md, idx: 4)
+    理由: ■筆者の視点セクション内に「能力和高速」の「和」が中国語の接続詞としてそのまま混入しており、正しくは助詞「と」を使うべき
+    理由: 目次には「3. 性能指標とベンチマーク」という見出しが明記されているが、本文では対応する見出しが一切なく、目次と本文構成が一致していない
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261204_101501.log
+
+🐦 X投稿: 6件 予約
+   - 2026-12-04 12:09
+   - 2026-12-04 15:32
+   - 2026-12-04 19:00
+   - 2026-12-04 21:49
+   - 2026-12-05 07:16
+   - 2026-12-05 09:23
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が21件あります:
+
+- note_article_20261201_103649.md (raw: output_prex_posts_20261201_101545.md, idx: 1)
+    理由: 片仮名語の誤変換：「サプライズ拡張技術」と「監督モジュール」という同一概念の訳語が分裂
+
+- note_article_20261201_103917.md (raw: output_prex_posts_20261201_101545.md, idx: 2)
+    理由: 長音符脱落誤変換：「ハネス」は「ハーネス」の誤変換
+
+- note_article_20261201_104135.md (raw: output_prex_posts_20261201_101545.md, idx: 3)
+    理由: 目次と本文構成の不一致：「3. 実施結果と開発者への影響」の見出しが欠落
+
+- note_article_20261201_104425.md (raw: output_prex_posts_20261201_101545.md, idx: 4)
+    理由: 日本語誤変換：「栄養不足」は「ラベルの不足」の誤変換
+    理由: LaTeXコマンド残骸：\capが未除去
+
+- note_article_20261201_104713.md (raw: output_prex_posts_20261201_101545.md, idx: 5)
+    理由: DPO訳語誤り：「ダイレクトパリティ」は「ダイレクトプリファレンス」の誤訳
+    理由: ハルシネーション：「高度な推論を要するシナリオ」は元データにない表現
+
+- note_article_20261202_103454.md (raw: output_prex_posts_20261202_101543.md, idx: 0)
+    理由: タイトルに簡体字中国語語彙混入（「在…上的…」「兼容性」）
+    理由: 本文に「オーディ」という脱字による意味不明な片仮名語
+
+- note_article_20261202_103734.md (raw: output_prex_posts_20261202_101543.md, idx: 1)
+    理由: ハルシネーション：タイトルで「NVIDIA GPU加速」と特化表記だが、元データではNVIDIA/AMD/Intelが並列に挙げられているだけ
+
+- note_article_20261202_103956.md (raw: output_prex_posts_20261202_101543.md, idx: 2)
+    理由: 同じ記事内で「多モーダル」（タイトル）と「多モータル」（本文）の表記ゆれ
+    理由: 「アテンション重数」という誤変換（正しくは「アテンション重み」）
+
+- note_article_20261202_104211.md (raw: output_prex_posts_20261202_101543.md, idx: 3)
+    理由: 見出し構造が崩れている：目次で■3が予告されているが、本文では■2の後が■4に飛んでいる
+
+- note_article_20261202_104440.md 
+
+⚠️ エラー/❌行が1件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Fri Dec  4 10:58:18 JST 2026 ===
