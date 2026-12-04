@@ -4424,5 +4424,69 @@
             ],
             "audit_at": "2026-12-03 10:53:03"
         }
+    },
+    "output_prex_posts_20261204_101552.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261204_103543",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_103543.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)",
+                "「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換"
+            ],
+            "audit_at": "2026-12-04 10:51:57"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261204_103820",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_103820.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル行に「グrounded Policy Learning (GPL)」という破損したカタカナ変換が残っている(正しくは「Grounded」のまま使うか「グラウンデッド」等にすべき)",
+                "「メソッドology」という破損したカタカナ+ローマ字混成語が目次・本文見出しに2箇所残っている(正しくは「方法論」または「メソドロジー」)"
+            ],
+            "audit_at": "2026-12-04 10:51:57"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261204_104108",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104108.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在",
+                "「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)"
+            ],
+            "audit_at": "2026-12-04 10:51:57"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261204_104326",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104326.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「主要な発見とパフォーマンス分析」セクション内(43行目)にMarkdownの残骸であるアスタリスク「*」が本文中に取り残されており、note.com上では「*」がそのまま表示されてしまう"
+            ],
+            "audit_at": "2026-12-04 10:51:57"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261204_104557",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104557.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "■筆者の視点セクション内に「能力和高速」の「和」が中国語の接続詞としてそのまま混入しており、正しくは助詞「と」を使うべき",
+                "目次には「3. 性能指標とベンチマーク」という見出しが明記されているが、本文では対応する見出しが一切なく、目次と本文構成が一致していない"
+            ],
+            "audit_at": "2026-12-04 10:51:57"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261204_104814",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104814.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-04 10:51:57"
+        }
     }
 }
