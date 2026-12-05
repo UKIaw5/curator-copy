@@ -148,3 +148,102 @@ Update available: cloakbrowser 0.5.8 → 0.7.4. Run: pip install --upgrade cloak
 ❌ Redirected to login page (https://web.social-dog.net/login?redirect=%2Fteams%2F1418529%2Fpublish%2Fqueue%2Flist). SocialDog session has expired.
    cookie-editorでweb.social-dog.netから新しいcookieを取得し、
    automation/socialdog_cookies.json を更新してください。
+To github.com:UKIaw5/curator-copy.git
+   83a2558..e09151a  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+❌ Error during socialdog_poster.py execution: Command '['/home/uk/Vault/curator-copy/.venv/bin/python3', 'automation/socialdog_poster.py']' returned non-zero exit status 1.
+⚠️ Continuing to Git sync so any work already done (scheduled posts, archived files) isn't left unsynced.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が10件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_103820.md (raw: output_prex_posts_20261204_101552.md, idx: 1)
+    理由: タイトル行に「グrounded Policy Learning (GPL)」という破損したカタカナ変換が残っている(正しくは「Grounded」のまま使うか「グラウンデッド」等にすべき)
+    理由: 「メソッドology」という破損したカタカナ+ローマ字混成語が目次・本文見出しに2箇所残っている(正しくは「方法論」または「メソドロジー」)
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261204_104326.md (raw: output_prex_posts_20261204_101552.md, idx: 3)
+    理由: 「主要な発見とパフォーマンス分析」セクション内(43行目)にMarkdownの残骸であるアスタリスク「*」が本文中に取り残されており、note.com上では「*」がそのまま表示されてしまう
+
+- note_article_20261204_104557.md (raw: output_prex_posts_20261204_101552.md, idx: 4)
+    理由: ■筆者の視点セクション内に「能力和高速」の「和」が中国語の接続詞としてそのまま混入しており、正しくは助詞「と」を使うべき
+    理由: 目次には「3. 性能指標とベンチマーク」という見出しが明記されているが、本文では対応する見出しが一切なく、目次と本文構成が一致していない
+
+- note_article_20261205_103505.md (raw: output_prex_posts_20261205_101544.md, idx: 0)
+    理由: 本文62行目に「幾何学的知感モデル」という誤変換がある(記事の他の箇所では正しく「知覚」と表記されているにもかかわらず、この箇所だけ「知感」という日本語として存在しない語になっている)
+
+- note_article_20261205_104048.md (raw: output_prex_posts_20261205_101544.md, idx: 2)
+    理由: 見出しに■記号が付いておらず、プレーンテキストのまま出力されている。目次の見出し文言と本文中の見出し文言が対応していない
+
+- note_article_20261205_104353.md (raw: output_prex_posts_20261205_101544.md, idx: 3)
+    理由: 「インフェレンス」→「インフェンス」という片仮名語の誤変換。同一概念の表記が記事内で不統一
+
+- note_article_20261205_104634.md (raw: output_prex_posts_20261205_101544.md, idx: 4)
+    理由: 「MiniX-M4」vs「MiniMax-M4」という固有名詞の表記不統一
+
+- note_article_20261205_104904.md (raw: output_prex_posts_20261205_101544.md, idx: 5)
+    理由: ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261205_101509.log
+
+🐦 X投稿: 0件 予約
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が10件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_103820.md (raw: output_prex_posts_20261204_101552.md, idx: 1)
+    理由: タイトル行に「グrounded Policy Learning (GPL)」という破損したカタカナ変換が残っている(正しくは「Grounded」のまま使うか「グラウンデッド」等にすべき)
+    理由: 「メソッドology」という破損したカタカナ+ローマ字混成語が目次・本文見出しに2箇所残っている(正しくは「方法論」または「メソドロジー」)
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261204_104326.md (raw: output_prex_posts_20261204_101552.md, idx: 3)
+    理由: 「主要な発見とパフォーマンス分析」セクション内(43行目)にMarkdownの残骸であるアスタリスク「*」が本文中に取り残されており、note.com上では「*」がそのまま表示されてしまう
+
+- note_article_20261204_104557.md (raw: output_prex_posts_20261204_101552.md, idx: 4)
+    理由: ■筆者の視点セクション内に「能力和高速」の「和」が中国語の接続詞としてそのまま混入しており、正しくは助詞「と」を使うべき
+    理由: 目次には「3. 性能指標とベンチマーク」という見出しが明記されているが、本文では対応する見出しが一切なく、目次と本文構成が一致していない
+
+- note_article_20261205_103505.md (raw: output_prex_posts_20261205_101544.md, idx: 0)
+    理由: 本文62行目に「幾何学的知感モデル」という誤変換がある(記事の他の箇所では正しく「知覚」と表記されているにもかかわら
+
+⚠️ エラー/❌行が3件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+   ❌ Redirected to login page (https://web.social-dog.net/login?redirect=%2Fteams%2F1418529%2Fpublish%2Fqueue%2Flist). SocialDog session has expired.
+   ❌ Error during socialdog_poster.py execution: Command '['/home/uk/Vault/curator-copy/.venv/bin/python3', 'automation/socialdog_poster.py']' returned non-zero exit status 1.
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Sat Dec  5 10:56:09 JST 2026 ===
