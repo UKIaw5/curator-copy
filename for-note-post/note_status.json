@@ -4430,12 +4430,9 @@
             "note_used": true,
             "generated_at": "20261204_103820",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_103820.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "タイトル行に「グrounded Policy Learning (GPL)」という破損したカタカナ変換が残っている(正しくは「Grounded」のまま使うか「グラウンデッド」等にすべき)",
-                "「メソッドology」という破損したカタカナ+ローマ字混成語が目次・本文見出しに2箇所残っている(正しくは「方法論」または「メソドロジー」)"
-            ],
-            "audit_at": "2026-12-04 10:51:57"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "2": {
             "note_used": true,
@@ -4452,22 +4449,17 @@
             "note_used": true,
             "generated_at": "20261204_104326",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104326.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「主要な発見とパフォーマンス分析」セクション内(43行目)にMarkdownの残骸であるアスタリスク「*」が本文中に取り残されており、note.com上では「*」がそのまま表示されてしまう"
-            ],
-            "audit_at": "2026-12-04 10:51:57"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "4": {
             "note_used": true,
             "generated_at": "20261204_104557",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104557.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "■筆者の視点セクション内に「能力和高速」の「和」が中国語の接続詞としてそのまま混入しており、正しくは助詞「と」を使うべき",
-                "目次には「3. 性能指標とベンチマーク」という見出しが明記されているが、本文では対応する見出しが一切なく、目次と本文構成が一致していない"
-            ],
-            "audit_at": "2026-12-04 10:51:57"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "5": {
             "note_used": true,
@@ -4485,11 +4477,9 @@
             "note_used": true,
             "generated_at": "20261205_103505",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_103505.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "本文62行目に「幾何学的知感モデル」という誤変換がある(記事の他の箇所では正しく「知覚」と表記されているにもかかわらず、この箇所だけ「知感」という日本語として存在しない語になっている)"
-            ],
-            "audit_at": "2026-12-05 10:51:28"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "1": {
             "note_used": true,
@@ -4503,31 +4493,25 @@
             "note_used": true,
             "generated_at": "20261205_104048",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104048.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "見出しに■記号が付いておらず、プレーンテキストのまま出力されている。目次の見出し文言と本文中の見出し文言が対応していない"
-            ],
-            "audit_at": "2026-12-05 10:51:28"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "3": {
             "note_used": true,
             "generated_at": "20261205_104353",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104353.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「インフェレンス」→「インフェンス」という片仮名語の誤変換。同一概念の表記が記事内で不統一"
-            ],
-            "audit_at": "2026-12-05 10:51:28"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "4": {
             "note_used": true,
             "generated_at": "20261205_104634",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104634.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「MiniX-M4」vs「MiniMax-M4」という固有名詞の表記不統一"
-            ],
-            "audit_at": "2026-12-05 10:51:28"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-05T12:52:47.105164"
         },
         "5": {
             "note_used": true,
@@ -4538,6 +4522,62 @@
                 "ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述"
             ],
             "audit_at": "2026-12-05 10:51:28"
+        }
+    },
+    "output_prex_posts_20261206_101541.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261206_103504",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_103504.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」の1項目目に英単語 \"revolutionary\" が日本語文中に翻訳されずにそのまま混入"
+            ],
+            "audit_at": "2026-12-06T10:50:19.445705"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261206_103727",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_103727.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-06T10:50:19.445705"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261206_104004",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104004.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「アーチテクチャ」は「アーキテクチャ」の誤変換（片仮名語破損）"
+            ],
+            "audit_at": "2026-12-06T10:50:19.445705"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261206_104234",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104234.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-06T10:50:19.445705"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261206_104540",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104540.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「ハルシネーション」が記事内で複数の異なる誤った表記に分裂（「ハリュイン」「ハルシン」）"
+            ],
+            "audit_at": "2026-12-06T10:50:19.445705"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261206_104743",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104743.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-06T10:50:19.445705"
         }
     }
 }

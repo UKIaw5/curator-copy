@@ -152,6 +152,9 @@ KNOWN_BAD_TERMS = {
     "改进": "改善",  # 2026-12-03 簡体字中国語混入
     "リンforcement": "Reinforcement",  # 2026-12-02 破損日英混成語
     "グrounded": "Grounded",  # 2026-12-04 破損カタカナ混成語
+    "インフェンス": "インファレンス",  # 2026-12-05 片仮名誤変換
+    "知感": "知覚",  # 2026-12-05 漢字誤変換
+    "MiniX-M4": "MiniMax-M4",  # 2026-12-05 固有名詞誤変換
 }
 
 def has_known_bad_term(text: str) -> list:
