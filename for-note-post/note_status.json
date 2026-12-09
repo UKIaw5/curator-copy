@@ -4698,5 +4698,63 @@
             ],
             "audit_at": "2026-12-08T10:50:34.833353"
         }
+    },
+    "output_prex_posts_20261209_101551.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261209_103449",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_103449.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261209_103655",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_103655.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文中に「見落れるリスク」という日本語として存在しない誤った活用形が2箇所に出現（正：見落とされるリスク等）"
+            ],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261209_103910",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_103910.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "片仮名語破損「逆工」が4箇所に反復使用（正：逆工学またはリバースエンジニアリング）"
+            ],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261209_104137",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_104137.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261209_104414",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_104414.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "複数の誤字・誤訳：「ハッギングフェイス」(正：ハギングフェイス)、「違異」(正：異なる)、「ブレンダー」(正：ブランダー)"
+            ],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261209_104651",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261209_104651.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル行が英語のまま未翻訳；「蒸融」は誤字(正：蒸留)"
+            ],
+            "audit_at": "2026-12-09T10:49:12.888958"
+        }
     }
 }

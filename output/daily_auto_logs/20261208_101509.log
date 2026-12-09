@@ -176,3 +176,121 @@ Update available: cloakbrowser 0.5.8 → 0.8.0. Run: pip install --upgrade cloak
 ✅ Scheduled for 2026-12-09 21:52!
 
 🎉 All posts scheduled! Archived file to `output/archive/output_x_posts_20261208_101545.md`!
+To github.com:UKIaw5/curator-copy.git
+   e12d836..368124c  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が13件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261205_104904.md (raw: output_prex_posts_20261205_101544.md, idx: 5)
+    理由: ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述
+
+- note_article_20261206_103504.md (raw: output_prex_posts_20261206_101541.md, idx: 0)
+    理由: 「■ この記事で得られること」の1項目目に英単語 "revolutionary" が日本語文中に翻訳されずにそのまま混入
+
+- note_article_20261206_104004.md (raw: output_prex_posts_20261206_101541.md, idx: 2)
+    理由: 「アーチテクチャ」は「アーキテクチャ」の誤変換（片仮名語破損）
+
+- note_article_20261206_104540.md (raw: output_prex_posts_20261206_101541.md, idx: 4)
+    理由: 「ハルシネーション」が記事内で複数の異なる誤った表記に分裂（「ハリュイン」「ハルシン」）
+
+- note_article_20261208_001533.md (raw: output_prex_posts_20261207_235627.md, idx: 0)
+    理由: Model Context Protocol (MCP)の訳語が不統一——本文の一箇所で誤って"Model Context Platform (MCP)"と記載
+
+- note_article_20261208_002344.md (raw: output_prex_posts_20261207_235627.md, idx: 3)
+    理由: テキスト破損: "エージェ語がルールを書き換えたり"(「エージェントが」の誤変換)
+    理由: 誤変換が2箇所: "曖徴的なドメイン"(正しくは「曖昧な」)
+    理由: ハルシネーション: Ostrom著書タイトル"The Governing of the Commons"が元データにない
+
+- note_article_20261208_002844.md (raw: output_prex_posts_20261207_235627.md, idx: 5)
+    理由: 簡体字中国語混入: "应用"→正しくは日本語の"応用"
+
+- note_article_20261208_103404.md (raw: output_prex_posts_20261208_101545.md, idx: 0)
+    理由: 本文14行目の「メカニ実行」は誤字(日本語として破綻した表記)
+
+- note_article_20261208_104056.md (raw: output_prex_posts_20261208_101545.md, idx: 3)
+    理由: 誤字「セーフティクリティシステム」(本来「セーフティクリティカルシステム」)
+    理由: 過大解釈による記述(元データはヘッジ表現)
+
+- note_article_20261208_104350.md (raw: output_prex_posts_20261208_101545.md, idx: 4)
+    理由: 技術的誤り：INT14と記載(本来INT4、記事内で不整合)
+
+- note_article_20261208_104622.md (raw: output_prex_posts_20261208_101545.md, idx: 5)
+    理由: LaTeX残骸(\piバックスラッシュ)
+    理由: 誤訳「自動データカーソン」(本来キュレーション)
+    理由: 「筆者の視点」の同一文が3回連続重複
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261208_101509.log
+
+🐦 X投稿: 6件 予約
+   - 2026-12-09 07:44
+   - 2026-12-09 09:37
+   - 2026-12-09 12:09
+   - 2026-12-09 15:18
+   - 2026-12-09 19:11
+   - 2026-12-09 21:52
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が13件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261205_104904.md (raw: output_prex_posts_20261205_101544.md, idx: 5)
+    理由: ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述
+
+- note_article_20261206_103504.md (raw: output_prex_posts_20261206_101541.md, idx: 0)
+    理由: 「■ この記事で得られること」の1項目目に英単語 "revolutionary" が日本語文中に翻訳されずにそのまま混入
+
+- note_article_20261206_104004.md (raw: output_prex_posts_20261206_101541.md, idx: 2)
+    理由: 「アーチテクチャ」は「アーキテクチャ」の誤変換（片仮名語破損）
+
+- note_article_20261206_104540.md (raw: output_prex_posts_20261206_101541.md, idx: 4)
+    理由: 「ハルシネーション」が記事内で複数の異なる誤った表記に分裂（「ハリュイン」「ハルシン」）
+
+- note_article_20261208_001533.md (raw: output_prex_posts_20261207_235627.md, idx: 0)
+    理由: Model Context Protocol (MCP)の訳語が不統一——本文の一箇所で誤って"Model Context Platform (MCP)"と記載
+
+- note_article_20261208_002344.md (raw: output_prex_posts_20261207_235627.md, idx: 3)
+    理由: テキスト破損: 
+
+⚠️ エラー/❌行が1件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Tue Dec  8 10:58:56 JST 2026 ===
