@@ -4756,5 +4756,64 @@
             ],
             "audit_at": "2026-12-09T10:49:12.888958"
         }
+    },
+    "output_prex_posts_20261210_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261210_103520",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_103520.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "固有名詞の表記揺れ: データセット名「EmiliaDuplex」→「EmphiumDuplex」の誤字",
+                "固有名詞の表記揺れ: プロダクト名「AmphionLive」→「AmphiumLive」の誤字",
+                "日本語と英語の混在破損: 「エージェントハarnessは」（「エージェントハーネス」が正しい）"
+            ],
+            "audit_at": "2026-12-10 10:50:10"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261210_103757",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_103757.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-10 10:50:10"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261210_104019",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_104019.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-10 10:50:10"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261210_104306",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_104306.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "誤訳: 「Chain-of-Thought」→「チェーン・オブ・サスペンション」（本文では「思考の連鎖」）",
+                "日本語破綻: 「筆者は…理解することができます」（「読者」が正しい）"
+            ],
+            "audit_at": "2026-12-10 10:50:10"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261210_104531",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_104531.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "見出し欠落: 目次の「3. 開発者にとっての重要性」が本文に存在しない"
+            ],
+            "audit_at": "2026-12-10 10:50:10"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261210_104748",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_104748.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-10 10:50:10"
+        }
     }
 }
