@@ -117,3 +117,158 @@ Stage2/3(Xポスト精製・校正)はClaude側の /refine-x-posts Skillで 行�
 
 --- Step 5: X post scheduling (SocialDog) + Git sync ---
 ⚠️ No pending X post files found in the output directory.
+To github.com:UKIaw5/curator-copy.git
+   be9f2c7..74ce671  main -> main
+=== Starting Scheduling & Sync Pipeline (Part B: Schedule & Git) ===
+
+Step 1: Launching SocialDog Auto-Scheduler...
+✅ SocialDog Poster executed successfully.
+
+Step 2: Committing and pushing changes to Git...
+📦 Changes committed. Pushing to remote...
+🚀 Successfully pushed to Git!
+
+✅ Pipeline execution (Part B) completed!
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が25件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261205_104904.md (raw: output_prex_posts_20261205_101544.md, idx: 5)
+    理由: ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述
+
+- note_article_20261206_103504.md (raw: output_prex_posts_20261206_101541.md, idx: 0)
+    理由: 「■ この記事で得られること」の1項目目に英単語 "revolutionary" が日本語文中に翻訳されずにそのまま混入
+
+- note_article_20261206_104004.md (raw: output_prex_posts_20261206_101541.md, idx: 2)
+    理由: 「アーチテクチャ」は「アーキテクチャ」の誤変換（片仮名語破損）
+
+- note_article_20261206_104540.md (raw: output_prex_posts_20261206_101541.md, idx: 4)
+    理由: 「ハルシネーション」が記事内で複数の異なる誤った表記に分裂（「ハリュイン」「ハルシン」）
+
+- note_article_20261208_001533.md (raw: output_prex_posts_20261207_235627.md, idx: 0)
+    理由: Model Context Protocol (MCP)の訳語が不統一——本文の一箇所で誤って"Model Context Platform (MCP)"と記載
+
+- note_article_20261208_002344.md (raw: output_prex_posts_20261207_235627.md, idx: 3)
+    理由: テキスト破損: "エージェ語がルールを書き換えたり"(「エージェントが」の誤変換)
+    理由: 誤変換が2箇所: "曖徴的なドメイン"(正しくは「曖昧な」)
+    理由: ハルシネーション: Ostrom著書タイトル"The Governing of the Commons"が元データにない
+
+- note_article_20261208_002844.md (raw: output_prex_posts_20261207_235627.md, idx: 5)
+    理由: 簡体字中国語混入: "应用"→正しくは日本語の"応用"
+
+- note_article_20261208_103404.md (raw: output_prex_posts_20261208_101545.md, idx: 0)
+    理由: 本文14行目の「メカニ実行」は誤字(日本語として破綻した表記)
+
+- note_article_20261208_104056.md (raw: output_prex_posts_20261208_101545.md, idx: 3)
+    理由: 誤字「セーフティクリティシステム」(本来「セーフティクリティカルシステム」)
+    理由: 過大解釈による記述(元データはヘッジ表現)
+
+- note_article_20261208_104350.md (raw: output_prex_posts_20261208_101545.md, idx: 4)
+    理由: 技術的誤り：INT14と記載(本来INT4、記事内で不整合)
+
+- note_article_20261208_104622.md (raw: output_prex_posts_20261208_101545.md, idx: 5)
+    理由: LaTeX残骸(\piバックスラッシュ)
+    理由: 誤訳「自動データカーソン」(本来キュレーション)
+    理由: 「筆者の視点」の同一文が3回連続重複
+
+- note_article_20261209_103655.md (raw: output_prex_posts_20261209_101551.md, idx: 1)
+    理由: 本文中に「見落れるリスク」という日本語として存在しない誤った活用形が2箇所に出現（正：見落とされるリスク等）
+
+- note_article_20261209_103910.md (raw: output_prex_posts_20261209_101551.md, idx: 2)
+    理由: 片仮名語破損「逆工」が4箇所に反復使用（正：逆工学またはリバースエンジニアリング）
+
+- note_article_20261209_104414.md (raw: output_prex_posts_20261209_101551.md, idx: 4)
+    理由: 複数の誤字・誤訳：「ハッギングフェイス」(正：ハギングフェイス)、「違異」(正：異なる)、「ブレンダー」(正：ブランダー)
+
+- note_article_20261209_104651.md (raw: output_prex_posts_20261209_101551.md, idx: 5)
+    理由: タイトル行が英語のまま未翻訳；「蒸融」は誤字(正：蒸留)
+
+- note_article_20261210_103520.md (raw: output_prex_posts_20261210_101545.md, idx: 0)
+    理由: 固有名詞の表記揺れ: データセット名「EmiliaDuplex」→「EmphiumDuplex」の誤字
+    理由: 固有名詞の表記揺れ: プロダクト名「AmphionLive」→「AmphiumLive」の誤字
+    理由: 日本語と英語の混在破損: 「エージェントハarnessは」（「エージェントハーネス」が正しい）
+
+- note_article_20261210_104306.md (raw: output_prex_posts_20261210_101545.md, idx: 3)
+    理由: 誤訳: 「Chain-of-Thought」→「チェーン・オブ・サスペンション」（本文では「思考の連鎖」）
+    理由: 日本語破綻: 「筆者は…理解することができます」（「読者」が正しい）
+
+- note_article_20261210_104531.md (raw: output_prex_posts_20261210_101545.md, idx: 4)
+    理由: 見出し欠落: 目次の「3. 開発者にとっての重要性」が本文に存在しない
+
+- note_article_20261211_103536.md (raw: output_prex_posts_20261211_101547.md, idx: 0)
+    理由: 本文25行目「飽重点」は「飽和点」の誤変換
+    理由: 本文41行目「ハースループ」は「ハーネスループ」の誤変換（ネが脱落）
+
+- note_article_20261211_103751.md (raw: output_prex_posts_20261211_101547.md, idx: 1)
+    理由: "Chain-of-Thought"が本文中で一貫して意味不明な片仮名語「チェーンオブサス」（正しくは「チェーンオブソート」）に誤変換（タイトル行・15行目・29行目）
+    理由: タイトルおよび4行目の「パーセプトコントロール可能」は元データの"per-request controllable"に対応しない意味不明な片仮名語になっている
+
+- note_article_20261211_104047.md (raw: output_prex_posts_20261211_101547.md, idx: 2)
+    理由: 「筆者の視点」内に簡体字中国語の文字「机制」が混入している（正しくは「機制」）
+    理由: "nats"を「ナッツ」に誤訳（正しくは「ナット」）
+
+- note_article_20261211_104320.md (raw: output_prex_posts_20261211_101547.md, idx: 3)
+    理由: 「筆者の視点」セクション内で重複したテキストが2回繰り返されている（フォーマット不良）
+    理由: 「メモリアアクセスパターン」の誤字（「ア」の重複）
+
+- note_article_20261211_104544.md (raw: output_prex_posts_20261211_101547.md, idx: 4)
+    理由: 同一用語「Denoiser」が「デノイザー」と「デノイサー」という異なる片仮名表記で混在している（14行目）
+
+次のサイクル: 原因を見てコードを修正 → 該当idxのnote_usedを外して再生成
+(autogenerate_note_article.py / --dry-run推奨) → /audit-drafts で再監査
+→ 合格したらpublish_to_note_free_batch.py / run_today_pipeline_partb.pyで公開
+
+--- Step 7: Notify (Discord + Notepad) ---
+
+--- Notification report content ---
+📅 curator-copy 日次実行レポート
+ログ: 20261211_101509.log
+
+🐦 X投稿: 0件 予約
+
+📝 note.com: 0件 公開
+
+--- Step 6: Final report (audit-failed articles still awaiting a fix) ---
+⚠️ 監査不合格で未公開のまま残っている記事が25件あります:
+
+- note_article_20261204_103543.md (raw: output_prex_posts_20261204_101552.md, idx: 0)
+    理由: 「■ この記事で得られること」セクション(5行目)で「1000万トークンのコンテキスト」と記載されているが、他の全箇所では「100万トークン」となっており、一桁(10倍)異なる数値が断定的事実として書かれている(ハルシネーション/内部矛盾)
+    理由: 「frontier-scale models」が「フロント層スケールモデル」と誤訳されており、日本語として意味の通らない片仮名語への誤変換
+
+- note_article_20261204_104108.md (raw: output_prex_posts_20261204_101552.md, idx: 2)
+    理由: 「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在
+    理由: 「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)
+
+- note_article_20261205_104904.md (raw: output_prex_posts_20261205_101544.md, idx: 5)
+    理由: ハルシネーション：元データに存在しない「クラウドネイティブアーキテクチャ」についての断定記述
+
+- note_article_20261206_103504.md (raw: output_prex_posts_20261206_101541.md, idx: 0)
+    理由: 「■ この記事で得られること」の1項目目に英単語 "revolutionary" が日本語文中に翻訳されずにそのまま混入
+
+- note_article_20261206_104004.md (raw: output_prex_posts_20261206_101541.md, idx: 2)
+    理由: 「アーチテクチャ」は「アーキテクチャ」の誤変換（片仮名語破損）
+
+- note_article_20261206_104540.md (raw: output_prex_posts_20261206_101541.md, idx: 4)
+    理由: 「ハルシネーション」が記事内で複数の異なる誤った表記に分裂（「ハリュイン」「ハルシン」）
+
+- note_article_20261208_001533.md (raw: output_prex_posts_20261207_235627.md, idx: 0)
+    理由: Model Context Protocol (MCP)の訳語が不統一——本文の一箇所で誤って"Model Context Platform (MCP)"と記載
+
+- note_article_20261208_002344.md (raw: output_prex_posts_20261207_235627.md, idx: 3)
+    理由: テキスト破損: 
+
+⚠️ エラー/❌行が1件検出されました(抜粋):
+   ❌ note.com session appears to be invalid (live check was redirected to the login page).
+--- end ---
+
+✅ Discord notification sent.
+
+=== Daily Auto Run finished: Fri Dec 11 10:54:33 JST 2026 ===

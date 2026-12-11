@@ -407,7 +407,7 @@ def main(draft_only=False):
 
                 # --- 4. 最終投稿ボタン ---
                 print("📢 Clicking final '投稿' (Publish) button...")
-                final_publish_btn = page.get_by_role("button", name=re.compile("投稿|公開")).filter(has_text=re.compile("投稿|公開")).last
+                final_publish_btn = page.get_by_role("button", name="投稿する")
 
                 if final_publish_btn.is_visible():
                     final_publish_btn.click()

@@ -4432,7 +4432,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_103820.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:08:47"
         },
         "2": {
             "note_used": true,
@@ -4451,7 +4453,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104326.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:17:11"
         },
         "4": {
             "note_used": true,
@@ -4459,7 +4463,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104557.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:17:48"
         },
         "5": {
             "note_used": true,
@@ -4479,7 +4485,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_103505.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:18:22"
         },
         "1": {
             "note_used": true,
@@ -4487,7 +4495,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_103725.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05 10:51:28"
+            "audit_at": "2026-12-05 10:51:28",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:18:56"
         },
         "2": {
             "note_used": true,
@@ -4495,7 +4505,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104048.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:19:30"
         },
         "3": {
             "note_used": true,
@@ -4503,7 +4515,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104353.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:20:03"
         },
         "4": {
             "note_used": true,
@@ -4511,7 +4525,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261205_104634.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-05T12:52:47.105164"
+            "audit_at": "2026-12-05T12:52:47.105164",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:20:37"
         },
         "5": {
             "note_used": true,
@@ -4541,7 +4557,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_103727.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-06T10:50:19.445705"
+            "audit_at": "2026-12-06T10:50:19.445705",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:21:10"
         },
         "2": {
             "note_used": true,
@@ -4559,7 +4577,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104234.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-06T10:50:19.445705"
+            "audit_at": "2026-12-06T10:50:19.445705",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:21:45"
         },
         "4": {
             "note_used": true,
@@ -4577,7 +4597,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261206_104743.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-06T10:50:19.445705"
+            "audit_at": "2026-12-06T10:50:19.445705",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:22:20"
         }
     },
     "output_prex_posts_20261207_235627.md": {
@@ -4597,7 +4619,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261208_001751.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-08 00:31:06"
+            "audit_at": "2026-12-08 00:31:06",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:22:53"
         },
         "2": {
             "note_used": true,
@@ -4605,7 +4629,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261208_002041.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-08 00:31:06"
+            "audit_at": "2026-12-08 00:31:06",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:23:27"
         },
         "3": {
             "note_used": true,
@@ -4625,7 +4651,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261208_002633.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-08 00:31:06"
+            "audit_at": "2026-12-08 00:31:06",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:24:01"
         },
         "5": {
             "note_used": true,
@@ -4655,7 +4683,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261208_103620.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-08T10:50:34.833353"
+            "audit_at": "2026-12-08T10:50:34.833353",
+            "published_to_note": true,
+            "published_at": "2026-12-11 17:24:39"
         },
         "2": {
             "note_used": true,
