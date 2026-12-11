@@ -4815,5 +4815,69 @@
             "audit_reasons": [],
             "audit_at": "2026-12-10 10:50:10"
         }
+    },
+    "output_prex_posts_20261211_101547.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261211_103536",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_103536.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文25行目「飽重点」は「飽和点」の誤変換",
+                "本文41行目「ハースループ」は「ハーネスループ」の誤変換（ネが脱落）"
+            ],
+            "audit_at": "2026-12-11 10:51:53"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261211_103751",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_103751.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "\"Chain-of-Thought\"が本文中で一貫して意味不明な片仮名語「チェーンオブサス」（正しくは「チェーンオブソート」）に誤変換（タイトル行・15行目・29行目）",
+                "タイトルおよび4行目の「パーセプトコントロール可能」は元データの\"per-request controllable\"に対応しない意味不明な片仮名語になっている"
+            ],
+            "audit_at": "2026-12-11 10:51:53"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261211_104047",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_104047.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「筆者の視点」内に簡体字中国語の文字「机制」が混入している（正しくは「機制」）",
+                "\"nats\"を「ナッツ」に誤訳（正しくは「ナット」）"
+            ],
+            "audit_at": "2026-12-11 10:51:53"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261211_104320",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_104320.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「筆者の視点」セクション内で重複したテキストが2回繰り返されている（フォーマット不良）",
+                "「メモリアアクセスパターン」の誤字（「ア」の重複）"
+            ],
+            "audit_at": "2026-12-11 10:51:53"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261211_104544",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_104544.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "同一用語「Denoiser」が「デノイザー」と「デノイサー」という異なる片仮名表記で混在している（14行目）"
+            ],
+            "audit_at": "2026-12-11 10:51:53"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261211_104754",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261211_104754.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-11 10:51:53"
+        }
     }
 }
