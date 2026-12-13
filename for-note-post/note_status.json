@@ -4989,5 +4989,67 @@
             "published_to_note": true,
             "published_at": "2026-12-12 11:02:36"
         }
+    },
+    "output_prex_posts_20261213_101540.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261213_103352",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_103352.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文51行目に生のLaTeX記法「\\pi_{0.5}」がドル記号無しで残存、フォーマット不良"
+            ],
+            "audit_at": "2026-12-13 10:48:21"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261213_103635",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_103635.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ PixelProbeの概要」内の「起与」は誤変換で正しくは「起因」"
+            ],
+            "audit_at": "2026-12-13 10:48:21"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261213_103858",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_103858.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「単一の局子的なフィードバック」の「局子的」は誤字で正しくは「局所的」、表記不統一"
+            ],
+            "audit_at": "2026-12-13 10:48:21"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261213_104107",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_104107.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「エアーキテクチャ」は誤変換で正しくは「アーキテクチャ」"
+            ],
+            "audit_at": "2026-12-13 10:48:21"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261213_104335",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_104335.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-13 10:48:21",
+            "published_to_note": true,
+            "published_at": "2026-12-13 10:52:34"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261213_104601",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261213_104601.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「局層的」は誤字で正しくは「局所的」、「蒸慮」は誤変換で正しくは「蒸留」"
+            ],
+            "audit_at": "2026-12-13 10:48:21"
+        }
     }
 }
