@@ -5051,5 +5051,69 @@
             ],
             "audit_at": "2026-12-13 10:48:21"
         }
+    },
+    "output_prex_posts_20261214_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261214_103645",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_103645.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-14 10:50:55",
+            "published_to_note": true,
+            "published_at": "2026-12-14 10:55:47"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261214_103910",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_103910.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文に誤字(誤変換)が2箇所ある。(1) 第2セクション「蒸留の目的関数としては、分布一致蒸慮（DMD）を採用し」の「蒸慮」は「蒸留」の誤字で、同じ段落内で正しい表記「蒸留」と誤った表記「蒸慮」が混在している",
+                "(2) 開発者への影響の箇条書き「少ステップの自己回語モデルは」の「自己回語」は「自己回帰」の誤字で、記事冒頭(セクション1)の正しい表記「自己回帰型（autoregressive）モデル」と表記が食い違っている。いずれも日本語として意味不明な誤変換であり、同一用語の表記不一致に該当する。"
+            ],
+            "audit_at": "2026-12-14 10:50:55"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261214_104104",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_104104.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-14 10:50:55",
+            "published_to_note": true,
+            "published_at": "2026-12-14 10:56:21"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261214_104345",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_104345.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "比較表(43-47行目)でGRPOの「主なリスク」を「探索空間の広さによる学習の難易度」と断定的に記載しているが、元データにはGRPOのリスクに関するこのような記述は一切存在せず、創作された内容(ハルシネーション)である",
+                "14・16行目に「\\mathcal{V}-Information」というLaTeXコマンドの残骸(バックスラッシュ+波括弧)がそのまま本文に露出しており、note.com上では数式としてレンダリングされず読者に意味不明な記号として表示される(Markdown/LaTeX残骸の除去漏れ)"
+            ],
+            "audit_at": "2026-12-14 10:50:55"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261214_104616",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_104616.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-14 10:50:55",
+            "published_to_note": true,
+            "published_at": "2026-12-14 10:56:57"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261214_104838",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261214_104838.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-14 10:50:55",
+            "published_to_note": true,
+            "published_at": "2026-12-14 10:57:31"
+        }
     }
 }
