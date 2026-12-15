@@ -5115,5 +5115,67 @@
             "published_to_note": true,
             "published_at": "2026-12-14 10:57:31"
         }
+    },
+    "output_prex_posts_20261215_101537.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261215_103550",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_103550.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-15 10:51:57",
+            "published_to_note": true,
+            "published_at": "2026-12-15 10:54:42"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261215_103816",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_103816.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトルおよび本文全体で「Universal Brain Model」の「Brain」を一貫して「ブライン」と誤表記しており、正しくは「ブレイン」であるべき。記事全体で15回以上繰り返される誤変換"
+            ],
+            "audit_at": "2026-12-15 10:51:57"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261215_104050",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_104050.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「Grounding」が「グアーディング」と誤表記されるべき「グラウンディング」。記事全体で複数回出現する誤変換"
+            ],
+            "audit_at": "2026-12-15 10:51:57"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261215_104312",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_104312.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「unsafe」が「ゼロアンセフ」と誤表記されるべき「アンセーフ」。長音脱落で意味不明瞭。記事内で表記が統一されていない"
+            ],
+            "audit_at": "2026-12-15 10:51:57"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261215_104617",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_104617.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-15 10:51:57",
+            "published_to_note": true,
+            "published_at": "2026-12-15 10:55:15"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261215_104921",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_104921.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「frontier language models」がタイトルで「前沿言語モデル」、本文で「前線言語モデル」と異なる訳語で表記。用語統一の欠落"
+            ],
+            "audit_at": "2026-12-15 10:51:57"
+        }
     }
 }
