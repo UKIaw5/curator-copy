@@ -5177,5 +5177,59 @@
             ],
             "audit_at": "2026-12-15 10:51:57"
         }
+    },
+    "output_prex_posts_20261216_101538.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261216_103144",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261216_103144.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-16 10:43:54",
+            "published_to_note": true,
+            "published_at": "2026-12-16 10:48:32"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261216_103411",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261216_103411.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-16 10:43:54",
+            "published_to_note": true,
+            "published_at": "2026-12-16 10:49:05"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261216_103635",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261216_103635.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "ハルシネーション（クラウドネイティブアプリケーションデプロイメント）",
+                "見出し4の欠落",
+                "LaTeX記法残骸(^{-11})"
+            ],
+            "audit_at": "2026-12-16 10:43:54"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261216_103915",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261216_103915.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-16 10:43:54",
+            "published_to_note": true,
+            "published_at": "2026-12-16 10:49:38"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261216_104144",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261216_104144.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "誤字「極め立っている」→「際立っている」"
+            ],
+            "audit_at": "2026-12-16 10:43:54"
+        }
     }
 }
