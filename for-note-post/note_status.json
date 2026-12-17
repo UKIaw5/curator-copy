@@ -5231,5 +5231,60 @@
             ],
             "audit_at": "2026-12-16 10:43:54"
         }
+    },
+    "output_prex_posts_20261217_101557.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261217_103224",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261217_103224.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "Markdownのイタリック記法残骸（_theta）がフォーマット崩れとして検出"
+            ],
+            "audit_at": "2026-12-17T10:45:37.360023"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261217_103442",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261217_103442.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "重大な誤訳：「latent」が「ラテン」と誤訳され、全体に蔓延",
+                "造語「メタセジキ」が意味不明な表現になっている",
+                "Markdown強調記号の残骸（_theta）が残存"
+            ],
+            "audit_at": "2026-12-17T10:45:37.360023"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261217_103740",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261217_103740.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-17T10:45:37.360023",
+            "published_to_note": true,
+            "published_at": "2026-12-17 10:49:32"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261217_104017",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261217_104017.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "誤った片仮名語「デテラミスト」（正しくは「デターミニスティック」）が2箇所",
+                "不自然な造語「修策」（repair strategiesの不完全な訳語）"
+            ],
+            "audit_at": "2026-12-17T10:45:37.360023"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261217_104332",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261217_104332.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトルの誤変換「バジェット」（本来「ベンチマーク」）"
+            ],
+            "audit_at": "2026-12-17T10:45:37.360023"
+        }
     }
 }
