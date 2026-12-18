@@ -5286,5 +5286,57 @@
             ],
             "audit_at": "2026-12-17T10:45:37.360023"
         }
+    },
+    "output_prex_posts_20261218_101547.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261218_103153",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261218_103153.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-18T10:45:16.819940",
+            "published_to_note": true,
+            "published_at": "2026-12-18 10:48:32"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261218_103437",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261218_103437.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-18T10:45:16.819940",
+            "published_to_note": true,
+            "published_at": "2026-12-18 10:49:05"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261218_103700",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261218_103700.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル直後の「■この記事で得られること」内の2番目の項目「OpenAIのSkydiveを上回る軽量で高速な代替品の解説」が、元データにない比較優位性の断定を含んでいる。元データはSkydiveとDeskDiveの速度・軽量性を直接比較したデータなし。"
+            ],
+            "audit_at": "2026-12-18T10:45:16.819940"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261218_103939",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261218_103939.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "セクション1の見出しの「ArchEval Infrastructure」が「Architecture Evaluation Infrastructure」と異なる表記になっており、用語一貫性が欠けている。"
+            ],
+            "audit_at": "2026-12-18T10:45:16.819940"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261218_104233",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261218_104233.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ この記事で得られること」の3つ目の箇条書きで日本語が不自然（「情報を流れるのに対応できる」は助詞誤用で意味が通らない）。"
+            ],
+            "audit_at": "2026-12-18T10:45:16.819940"
+        }
     }
 }
