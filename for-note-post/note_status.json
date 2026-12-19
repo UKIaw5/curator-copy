@@ -5338,5 +5338,63 @@
             ],
             "audit_at": "2026-12-18T10:45:16.819940"
         }
+    },
+    "output_prex_posts_20261219_101547.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261219_103607",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_103607.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文25行目「高性能な外部モデルを割り当けるといった最適化が可能になるとみられます」の「割り当ける」は存在しない動詞の活用形で、正しくは「割り当てる」(日本語の誤変換・誤字)"
+            ],
+            "audit_at": "2026-12-19 10:53:41"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261219_103933",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_103933.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文冒頭(17行目)「ESP32-S3マイコンクロップを用いて」の「マイコンクロップ」が日本語として意味不明な片仮名語になっている(正しくは「マイコン」または「マイクロコントローラ」、おそらく「マイコンチップ」の誤変換)"
+            ],
+            "audit_at": "2026-12-19 10:53:41"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261219_104224",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_104224.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文末尾(結論部、55行目)で「自身対戦」が「自身対練」という誤字・造語になっており、記事内で同じ用語の表記が不統一"
+            ],
+            "audit_at": "2026-12-19 10:53:41"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261219_104538",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_104538.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文17行目の「ローキール」は意味不明な片仮名誤変換で、正しくは「ローカル」。他の箇所では正しく「ローカル」と表記されており、同一用語内で表記が不一致"
+            ],
+            "audit_at": "2026-12-19 10:53:41"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261219_104806",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_104806.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-19 10:53:41"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261219_105031",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_105031.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-19 10:53:41"
+        }
     }
 }
