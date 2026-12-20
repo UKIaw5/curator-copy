@@ -5396,5 +5396,62 @@
             "audit_reasons": [],
             "audit_at": "2026-12-19 10:53:41"
         }
+    },
+    "output_prex_posts_20261220_101539.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261220_103410",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_103410.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "ハルシネーション：元データにない「コードの再利用性」「メンテナンス性」を断定的に述べている"
+            ],
+            "audit_at": "2026-12-20 10:47:41"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261220_103633",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_103633.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "意味反転：元データを逆に解釈",
+                "片仮名表記不一致：「フリュイッド」と「フリュイド」"
+            ],
+            "audit_at": "2026-12-20 10:47:41"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261220_103853",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_103853.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "日本語品質：「ガーメントデザインとそのとの統合」という名詞脱落による意味不明な表現"
+            ],
+            "audit_at": "2026-12-20 10:47:41"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261220_104046",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104046.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-20 10:47:41"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261220_104305",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104305.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-20 10:47:41"
+        },
+        "5": {
+            "note_used": true,
+            "generated_at": "20261220_104521",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104521.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-20 10:47:41"
+        }
     }
 }
