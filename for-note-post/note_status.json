@@ -5453,5 +5453,45 @@
             "audit_reasons": [],
             "audit_at": "2026-12-20 10:47:41"
         }
+    },
+    "output_prex_posts_20261221_101540.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261221_102746",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261221_102746.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "片仮名誤変換「セーフティクリティ」(正しくは「セーフティクリティカル」); 参考リンクのURLが元データと異なるものに差し替わっている"
+            ],
+            "audit_at": "2026-12-21 10:37:44"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261221_102959",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261221_102959.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-21 10:37:44"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261221_103313",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261221_103313.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "片仮名誤変換「セマンティックミュタショナル」(正しくは「ミューテーショナル」または「ミュテーショナル」)、記事全体で一貫して誤変換"
+            ],
+            "audit_at": "2026-12-21 10:37:44"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261221_103519",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261221_103519.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "片仮名誤変換「ドュアル」(正しくは「デュアル」)、記事全体で一貫して誤変換が使われている"
+            ],
+            "audit_at": "2026-12-21 10:37:44"
+        }
     }
 }
