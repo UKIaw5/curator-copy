@@ -5493,5 +5493,57 @@
             ],
             "audit_at": "2026-12-21 10:37:44"
         }
+    },
+    "output_prex_posts_20261222_101606.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261222_103006",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103006.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-22 10:41:37"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261222_103222",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103222.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「出てきる」は誤字で、正しくは「出てくる」（動詞の活用ミス)"
+            ],
+            "audit_at": "2026-12-22 10:41:37"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261222_103417",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103417.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「Villona-2B-VL-2603」という誤記あり（正しくは「Villanova-2B-VL-2603」、「nova」が脱落）"
+            ],
+            "audit_at": "2026-12-22 10:41:37"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261222_103653",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103653.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「retrieval systems」の訳語が「取り扱いシステム」と「検索システム」で不統一",
+                "「multimodal」が「多モーダル」と「マルチモーダル」で表記が揺れている"
+            ],
+            "audit_at": "2026-12-22 10:41:37"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261222_103927",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103927.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "元データにない「AIの精度・効率向上」が断定的に書かれている（ハルシネーション）",
+                "見出し「■ 3. 主な発見と開発者への影響」が欠落、箇条書きが見出しなしになっている（フォーマット崩れ）"
+            ],
+            "audit_at": "2026-12-22 10:41:37"
+        }
     }
 }
