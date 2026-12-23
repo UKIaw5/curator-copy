@@ -5545,5 +5545,47 @@
             ],
             "audit_at": "2026-12-22 10:41:37"
         }
+    },
+    "output_prex_posts_20261223_101606.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261223_102925",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261223_102925.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「スケルチョン」という不自然な片仮名誤変換（正: 「スキャフォールド」、from \"scaffold\"）"
+            ],
+            "audit_at": "2026-12-23 10:38:59"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261223_103145",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261223_103145.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-23 10:38:59"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261223_103414",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261223_103414.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル「アッセント」→「アクセント」への誤変換（本文では正しく「アクセント」と表記）",
+                "本文「ナイジェージ系」→「ナイジェリア系」への誤変換"
+            ],
+            "audit_at": "2026-12-23 10:38:59"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261223_103700",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261223_103700.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「運用リスレンス」→「運用レジリエンス」への誤変換",
+                "「■ 筆者の視点」セクションが記事末尾で重複"
+            ],
+            "audit_at": "2026-12-23 10:38:59"
+        }
     }
 }
