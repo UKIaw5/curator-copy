@@ -5587,5 +5587,41 @@
             ],
             "audit_at": "2026-12-23 10:38:59"
         }
+    },
+    "output_prex_posts_20261224_101543.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261224_102858",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_102858.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-24 10:37:54"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261224_103115",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_103115.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "簡体字中国語混入 - 「基带」は「ベースバンド処理」が正しい"
+            ],
+            "audit_at": "2026-12-24 10:37:54"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261224_103341",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_103341.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-24 10:37:54"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261224_103607",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_103607.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-24 10:37:54"
+        }
     }
 }
