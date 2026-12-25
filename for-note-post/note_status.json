@@ -5623,5 +5623,55 @@
             "audit_reasons": [],
             "audit_at": "2026-12-24 10:37:54"
         }
+    },
+    "output_prex_posts_20261225_101547.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261225_103231",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_103231.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文22行目「1. ワールドモデルによる導導カリキュラム(速度と網羅性)」の「導導」が日本語として意味不明な誤変換(おそらく「誘導」または「主導」の誤り)"
+            ],
+            "audit_at": "2026-12-25 10:48:40"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261225_103429",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_103429.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "本文13行目ブロック内の「つれに配慮」という誤変換。同段落内の正しい表記「もつれ」と比較すると明らかに「も」が脱落"
+            ],
+            "audit_at": "2026-12-25 10:48:40"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261225_103717",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_103717.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "同一用語「エンボディメント」vs「エムボディメント」の表記ゆれ。「■ この記事で得られること」セクション内で「エムボディメント」と誤記"
+            ],
+            "audit_at": "2026-12-25 10:48:40"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261225_104000",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_104000.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "元データのヘッジ表現(「Rattle is not a standard language」)が落とされて、生成記事では「本プロジェクトは『Rattle』と呼ばれる言語を採用」と断定的に記述。ハルシネーション"
+            ],
+            "audit_at": "2026-12-25 10:48:40"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261225_104218",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_104218.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-25 10:48:40"
+        }
     }
 }
