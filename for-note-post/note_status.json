@@ -5673,5 +5673,54 @@
             "audit_reasons": [],
             "audit_at": "2026-12-25 10:48:40"
         }
+    },
+    "output_prex_posts_20261226_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261226_103210",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_103210.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "モデル名の表記揺れ: 記事全体では「W-WAM」が正しく使われているが、「■ 開発者へのインパクト」セクションの2箇所(「W-AMスタイルのトレーニング」「W-AMアーキテクチャ」)だけ「W」が1文字脱落し「W-AM」という別物のような誤記になっている(本来は「W-WAM」)",
+                "同一用語の表記揺れ: 「レギュラライザ」(技術的洞察と削減検証セクション)と「レギュラライザー」(開発者へのインパクトセクション)で長音の有無が不統一"
+            ],
+            "audit_at": "2026-12-26 10:44:43"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261226_103436",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_103436.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "「■ メカニズムとアーキテクチャ」セクション冒頭(17行目)の「ループ・ウェ用プログラミングの核心的なメカニズムは、重み空間への書き込み(Weight-Space Writing)にある。」という箇所で、本来「ループ・ウェイト・スペース・プログラミング」であるべき用語が「ループ・ウェ用プログラミング」という意味不明な表記に誤変換されている。タイトル(1行目)や他の本文箇所では正しく「ループ・ウェイト・スペース・プログラミング」と表記されており、この1箇所だけ表記が崩れている不整合な誤字。"
+            ],
+            "audit_at": "2026-12-26 10:44:43"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261226_103713",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_103713.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトル行および「■ この記事で得られること」セクションでは原語\"Cross-Carrier\"を「マルチキャリアー構成攻撃」と訳しているが、目次・本文見出し・結論・筆者の視点では一貫して「クロスキャリアー構成攻撃」と訳されており、同一概念の訳語が記事内で統一されていない(タイトルと本文冒頭の訳語不一致)"
+            ],
+            "audit_at": "2026-12-26 10:44:43"
+        },
+        "3": {
+            "note_used": true,
+            "generated_at": "20261226_104003",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_104003.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-26 10:44:43"
+        },
+        "4": {
+            "note_used": true,
+            "generated_at": "20261226_104227",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_104227.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-26 10:44:43"
+        }
     }
 }
