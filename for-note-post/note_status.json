@@ -5722,5 +5722,29 @@
             "audit_reasons": [],
             "audit_at": "2026-12-26 10:44:43"
         }
+    },
+    "output_prex_posts_20261227_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261227_102305",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261227_102305.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "簡体字「现实」の混入(正しくは「現實」)",
+                "タイトル「実時」と本文「リアルタイム」の訳語不統一"
+            ],
+            "audit_at": "2026-12-27 10:27:56"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261227_102613",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261227_102613.md",
+            "audit_passed": false,
+            "audit_reasons": [
+                "タイトルに未翻訳の英語「Large Language Model」(「大規模言語モデル」に訳すべき)",
+                "簡体字「同时」の混入(正しくは「同時」)"
+            ],
+            "audit_at": "2026-12-27 10:27:56"
+        }
     }
 }
