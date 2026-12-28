@@ -5746,5 +5746,15 @@
             ],
             "audit_at": "2026-12-27 10:27:56"
         }
+    },
+    "output_prex_posts_20261228_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261228_102125",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261228_102125.md",
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-28 10:23:15"
+        }
     }
 }
