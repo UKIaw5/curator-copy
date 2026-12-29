@@ -4440,12 +4440,16 @@
             "note_used": true,
             "generated_at": "20261204_104108",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261204_104108.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「speculation」の片仮名表記が記事内で統一されておらず、タイトル・第1章は「スペクュレーション」、第2章・開発者向けセクションでは「スペクキュレーション」という誤った表記が混在",
-                "「utility function」の訳語が記事内で不統一(第2章では「有用性」、第3章では「用量関数」という誤訳)"
-            ],
-            "audit_at": "2026-12-04 10:51:57"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            },
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:41:36"
         },
         "3": {
             "note_used": true,
@@ -4607,11 +4611,14 @@
             "note_used": true,
             "generated_at": "20261208_001533",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261208_001533.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "Model Context Protocol (MCP)の訳語が不統一——本文の一箇所で誤って\"Model Context Platform (MCP)\"と記載"
-            ],
-            "audit_at": "2026-12-08 00:31:06"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            }
         },
         "1": {
             "note_used": true,
@@ -4841,11 +4848,14 @@
             "note_used": true,
             "generated_at": "20261210_104531",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261210_104531.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "見出し欠落: 目次の「3. 開発者にとっての重要性」が本文に存在しない"
-            ],
-            "audit_at": "2026-12-10 10:50:10"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            }
         },
         "5": {
             "note_used": true,
@@ -5171,11 +5181,14 @@
             "note_used": true,
             "generated_at": "20261215_104921",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261215_104921.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「frontier language models」がタイトルで「前沿言語モデル」、本文で「前線言語モデル」と異なる訳語で表記。用語統一の欠落"
-            ],
-            "audit_at": "2026-12-15 10:51:57"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            }
         }
     },
     "output_prex_posts_20261216_101538.md": {
@@ -5386,7 +5399,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_104806.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-19 10:53:41"
+            "audit_at": "2026-12-19 10:53:41",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:31:47"
         },
         "5": {
             "note_used": true,
@@ -5394,7 +5409,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261219_105031.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-19 10:53:41"
+            "audit_at": "2026-12-19 10:53:41",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:32:20"
         }
     },
     "output_prex_posts_20261220_101539.md": {
@@ -5435,7 +5452,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104046.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-20 10:47:41"
+            "audit_at": "2026-12-20 10:47:41",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:32:53"
         },
         "4": {
             "note_used": true,
@@ -5443,7 +5462,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104305.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-20 10:47:41"
+            "audit_at": "2026-12-20 10:47:41",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:33:26"
         },
         "5": {
             "note_used": true,
@@ -5451,7 +5472,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261220_104521.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-20 10:47:41"
+            "audit_at": "2026-12-20 10:47:41",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:33:59"
         }
     },
     "output_prex_posts_20261221_101540.md": {
@@ -5471,7 +5494,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261221_102959.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-21 10:37:44"
+            "audit_at": "2026-12-21 10:37:44",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:34:32"
         },
         "2": {
             "note_used": true,
@@ -5501,7 +5526,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103006.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-22 10:41:37"
+            "audit_at": "2026-12-22 10:41:37",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:35:05"
         },
         "1": {
             "note_used": true,
@@ -5527,12 +5554,14 @@
             "note_used": true,
             "generated_at": "20261222_103653",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261222_103653.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "「retrieval systems」の訳語が「取り扱いシステム」と「検索システム」で不統一",
-                "「multimodal」が「多モーダル」と「マルチモーダル」で表記が揺れている"
-            ],
-            "audit_at": "2026-12-22 10:41:37"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            }
         },
         "4": {
             "note_used": true,
@@ -5563,7 +5592,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261223_103145.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-23 10:38:59"
+            "audit_at": "2026-12-23 10:38:59",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:35:38"
         },
         "2": {
             "note_used": true,
@@ -5595,7 +5626,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_102858.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-24 10:37:54"
+            "audit_at": "2026-12-24 10:37:54",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:36:11"
         },
         "1": {
             "note_used": true,
@@ -5613,7 +5646,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_103341.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-24 10:37:54"
+            "audit_at": "2026-12-24 10:37:54",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:36:45"
         },
         "3": {
             "note_used": true,
@@ -5621,7 +5656,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261224_103607.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-24 10:37:54"
+            "audit_at": "2026-12-24 10:37:54",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:37:18"
         }
     },
     "output_prex_posts_20261225_101547.md": {
@@ -5649,11 +5686,14 @@
             "note_used": true,
             "generated_at": "20261225_103717",
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_103717.md",
-            "audit_passed": false,
-            "audit_reasons": [
-                "同一用語「エンボディメント」vs「エムボディメント」の表記ゆれ。「■ この記事で得られること」セクション内で「エムボディメント」と誤記"
-            ],
-            "audit_at": "2026-12-25 10:48:40"
+            "audit_passed": true,
+            "audit_reasons": [],
+            "audit_at": "2026-12-30 00:41:00",
+            "info": {
+                "audit_passed": true,
+                "audit_reasons": [],
+                "audit_at": "2026-12-30T00:40:00"
+            }
         },
         "3": {
             "note_used": true,
@@ -5671,7 +5711,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261225_104218.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-25 10:48:40"
+            "audit_at": "2026-12-25 10:48:40",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:37:54"
         }
     },
     "output_prex_posts_20261226_101545.md": {
@@ -5712,7 +5754,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_104003.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-26 10:44:43"
+            "audit_at": "2026-12-26 10:44:43",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:38:27"
         },
         "4": {
             "note_used": true,
@@ -5720,7 +5764,9 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261226_104227.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-26 10:44:43"
+            "audit_at": "2026-12-26 10:44:43",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:39:01"
         }
     },
     "output_prex_posts_20261227_101545.md": {
@@ -5754,7 +5800,26 @@
             "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261228_102125.md",
             "audit_passed": true,
             "audit_reasons": [],
-            "audit_at": "2026-12-28 10:23:15"
+            "audit_at": "2026-12-28 10:23:15",
+            "published_to_note": true,
+            "published_at": "2026-12-30 00:39:34"
+        }
+    },
+    "output_prex_posts_20261229_101545.md": {
+        "0": {
+            "note_used": true,
+            "generated_at": "20261229_102618",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261229_102618.md"
+        },
+        "1": {
+            "note_used": true,
+            "generated_at": "20261229_102835",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261229_102835.md"
+        },
+        "2": {
+            "note_used": true,
+            "generated_at": "20261229_103111",
+            "generated_file": "/home/uk/Vault/curator-copy/for-note-post/output/note_article_20261229_103111.md"
         }
     }
 }
